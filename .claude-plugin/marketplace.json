@@ -1,0 +1,14 @@
+{
+  "name": "stock-team-marketplace",
+  "owner": {
+    "name": "stock-team"
+  },
+  "plugins": [
+    {
+      "name": "my-stock-team",
+      "source": ".",
+      "version": "1.0.0",
+      "description": "역할별 애널리스트 5종(펀더멘털·기술적·뉴스·리스크·검증) + 리서치 파이프라인 커맨드 + PPTX 리포트 스킬."
+    }
+  ]
+}

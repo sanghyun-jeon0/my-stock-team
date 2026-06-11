@@ -1,0 +1,11 @@
+{
+  "name": "my-stock-team",
+  "displayName": "My Stock Team",
+  "version": "1.0.0",
+  "description": "장기 가치투자 관점의 역할별 애널리스트 서브에이전트 5종, 종목 리서치를 디자인된 PPTX로 내보내는 스킬, 그리고 전체 리서치 파이프라인 커맨드를 묶은 플러그인입니다.",
+  "author": {
+    "name": "stock-team"
+  },
+  "keywords": ["stock", "research", "analyst", "pptx", "finance", "value-investing"],
+  "license": "MIT"
+}
